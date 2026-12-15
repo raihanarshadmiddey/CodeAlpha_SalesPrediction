@@ -116,5 +116,5 @@ The script will print dataset and model information in the terminal and display 
 
 ## Author
 
-**CodeAlpha Sales Prediction Project**
+**Raihan Arshad Middey **
 
